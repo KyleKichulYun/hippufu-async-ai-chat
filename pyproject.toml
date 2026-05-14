@@ -32,3 +32,6 @@ ignore = []
 
 [tool.ruff.isort]
 known-first-party = ["app"]
+
+[tool.poetry]
+package-mode = false
